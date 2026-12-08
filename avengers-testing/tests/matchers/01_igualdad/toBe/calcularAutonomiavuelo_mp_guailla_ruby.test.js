@@ -1,5 +1,5 @@
 const { calcularAutonomiaVuelo_mp_guailla_ruby } =
-    require('../../../src/matchers/toBe/calcularAutonomiavuelo_mp_guailla_ruby');
+    require('../../../../src/matchers/toBe/calcularAutonomiavuelo_mp_guailla_ruby');
 
 describe('Autonomía del bus', () => {
 
