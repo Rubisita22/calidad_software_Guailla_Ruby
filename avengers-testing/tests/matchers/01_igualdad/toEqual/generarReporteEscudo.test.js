@@ -1,7 +1,7 @@
 const { generarReporteEscudo } =
-    require('../../../../src/matchers/toEqual/generarReporteEscudo');
-describe('Generación de reporte de escudo', () => {
+    require('../../../../src/matchers/01_igualdad/toEqual/generarReporteEscudo');
 
+describe('Generación de reporte de escudo', () => {
     test('Calculo el daño absorbido y restante', () => {
         const danioInicial = 100;
         const porcentajeAbsorcion = 50;
