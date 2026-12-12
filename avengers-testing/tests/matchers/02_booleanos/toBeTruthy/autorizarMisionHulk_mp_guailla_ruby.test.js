@@ -1,5 +1,5 @@
 const { autorizarMisionHulk_mp_guailla_ruby } =
-    require('../../src/matchers/toBeTruthy/autorizarMisionHulk_mp_guailla_ruby');
+    require('../../../../src/matchers/02_booleanos/toBeTruthy/autorizarMisionHulk_mp_guailla_ruby');
 
 describe('Autorización de salida de unidad', () => {
 

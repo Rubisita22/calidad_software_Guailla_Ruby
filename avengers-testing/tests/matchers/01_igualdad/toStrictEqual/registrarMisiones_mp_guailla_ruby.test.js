@@ -1,6 +1,5 @@
 const { registrarMisiones_mp_guailla_ruby } =
-    require('../../../src/matchers/toStrictEqual/registrarMisiones_mp_guailla_ruby');
-
+    require('../../../../src/matchers/01_igualdad/toStrictEqual/registrarMisiones_mp_guailla_ruby');
 describe('Registro de rutas', () => {
 
     test('Se registra una nueva ruta con los datos proporcionados', () => {
