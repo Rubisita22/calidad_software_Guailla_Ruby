@@ -1,5 +1,5 @@
 const { generarReporteEscudo_mp_guailla_ruby } =
-    require('../../../src/matchers/toEqual/generarReporteEscudo_mp_guailla_ruby');
+    require('../../../../src/matchers/01_igualdad/toEqual/generarReporteEscudo_mp_guailla_ruby');
 
 describe('Generación de reporte de tarifa', () => {
 
